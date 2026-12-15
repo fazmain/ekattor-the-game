@@ -1,0 +1,91 @@
+EKATTOR - CREDITS
+=================
+
+This game uses the following third-party assets. Thank you to their authors.
+
+3D models (Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/; all modified for the game:
+re-oriented, rescaled, simplified, re-textured; left-hand-drive cars mirrored, plates and badges removed)
+
+  "1963 Volkswagen Beetle" by aleksey.matveenko (sketchfab.com), CC BY 4.0, modified
+  "Hindustan Ambassador" by rSquare (sketchfab.com), CC BY 4.0, modified
+  "Lasley '67" by DanielZhabotinsky (sketchfab.com), CC BY 4.0, modified
+  "Sialia SW '68" by DanielZhabotinsky (sketchfab.com), CC BY 4.0, modified
+  "Chevrolet Impala 1963" by DmitryBorisov (sketchfab.com), CC BY 4.0, modified
+  "FREE 1940s City Bus/Coach (White Motor Co.)" by robinmikart (sketchfab.com), CC BY 4.0, modified
+  "Rickshaw" by reshmakhatoon78654 (sketchfab.com), CC BY 4.0, modified
+  "Lambretta" by AAdams3112 (sketchfab.com), CC BY 4.0, modified
+  "Browning Hi-Power" by MaX3Dd (sketchfab.com), CC BY 4.0, modified
+  "HK G3A3 Low Poly" by mehmetuysun (sketchfab.com), CC BY 4.0, modified
+  "Lee Enfield SMLE MKIII" by skaveria (sketchfab.com), CC BY 4.0, modified
+  "low-poly STEN Mk.II" by DU1701 (sketchfab.com), CC BY 4.0, modified
+  "TYPE-56 LOW POLY" by eninbolshevik1918 (sketchfab.com), CC BY 4.0, modified
+  "Mills Bomb" by venomousbadger (sketchfab.com), CC BY 4.0, modified
+  "Old Wrist Watch DH" by twilightfox (sketchfab.com), CC BY 4.0, modified
+  "Vintage Radio" by Discovered (sketchfab.com), CC BY 4.0, modified
+  "lonthon" by [author to be supplied by owner] (sketchfab.com), modified
+  "1930s style typewriter, unbranded" by KWojcik (sketchfab.com), CC BY 4.0, modified
+  "CROMPTON CEILING FAN" by akhalas (sketchfab.com), CC BY 4.0, modified
+
+Sounds and effects (Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/; cut, mixed and re-encoded)
+
+  "2 High Quality Explosions" by Michel Baradari (apollo-music.de), hosted by qubodup, CC-BY 3.0, https://opengameart.org/content/2-high-quality-explosions
+  "Big Explosion" (DeathFlash.flac) by Lamoot, CC-BY 3.0, https://opengameart.org/content/big-explosion
+  "3 Background Crash Explosion Bang Sounds" by qubodup (dual-licensed CC-BY 3.0 / GPL; we use it under CC-BY 3.0), CC-BY 3.0, https://opengameart.org/content/3-background-crash-explosion-bang-sounds
+  "Car Engine Loop 96kHz, 4s" by qubodup (dual CC-BY 3.0 / GPL; used under CC-BY 3.0), CC-BY 3.0, https://opengameart.org/content/car-engine-loop-96khz-4s
+  "Car Tire Skid Squealing" + "Car tire squeal skid loop" by qubodup, CC-BY 3.0, https://opengameart.org/content/car-tire-skid-squealing , https://opengameart.org/content/car-tire-squeal-skid-loop
+  "Footsteps on different surfaces" by congusbongus, derived from Freesound recordings by swuing, Eelke, ceberation, EminYILDIRIM (CC-BY 3.0) and Ali_6868 (CC0). Each subfolder has its own license.txt, CC-BY 3.0, https://opengameart.org/content/footsteps-on-different-surfaces
+  "Whistles" by dklon, CC-BY 3.0, https://opengameart.org/content/whistles
+
+Public domain (CC0) assets, credited with thanks
+
+  Brown Mud Dry by Rob Tuytel, CC0, https://polyhaven.com/a/brown_mud_dry
+  Sparse Grass by Amal Kumar, CC0, https://polyhaven.com/a/sparse_grass
+  Worn Cracked Plaster by Amal Kumar, CC0, https://polyhaven.com/a/worn_cracked_plaster
+  Ammo Box by DanKit, CC0, https://polyhaven.com/a/ammo_box
+  Barrel_01 by Jorge Camacho, CC0, https://polyhaven.com/a/Barrel_01
+  Brass Pot 01 by Rico Cilliers, CC0, https://polyhaven.com/a/brass_pot_01
+  Folding Wooden Stool by Ulan Cabanilla, CC0, https://polyhaven.com/a/folding_wooden_stool
+  Metal Jerrycan by Sean Buckley, CC0, https://polyhaven.com/a/metal_jerrycan
+  Metal Jug by Anzor Lezhava, CC0, https://polyhaven.com/a/metal_jug
+  Oil Tin by Niklas, CC0, https://polyhaven.com/a/oil_tin
+  Painted Wooden Chair 01 by Kuutti Siitonen, CC0, https://polyhaven.com/a/painted_wooden_chair_01
+  Painted Wooden Table by Kirill Sannikov, CC0, https://polyhaven.com/a/painted_wooden_table
+  Rollershutter Door by MP, CC0, https://polyhaven.com/a/rollershutter_door
+  Rollershutter Window 01 by MP, CC0, https://polyhaven.com/a/rollershutter_window_01
+  Vintage Radio Transceiver by Mateusz Sadek, CC0, https://polyhaven.com/a/vintage_radio_transceiver
+  Vintage Suitcase by Maximilian Schuster, CC0, https://polyhaven.com/a/vintage_suitcase
+  Wall Clock by PierreB3D, CC0, https://polyhaven.com/a/wall_clock
+  Wicker Basket 01 by Kuutti Siitonen, CC0, https://polyhaven.com/a/wicker_basket_01
+  Wooden Crate 01 by James Ray Cock, CC0, https://polyhaven.com/a/wooden_crate_01
+  Wooden Military Crate by Prabhjinder Singh, CC0, https://polyhaven.com/a/wooden_military_crate
+  Particle Pack (80 sprites: smoke, fire, flame, muzzle, spark, scorch, dirt, trace) by Kenney, CC0, https://kenney.nl/assets/particle-pack
+  Crash Collision by qubodup, CC0, https://opengameart.org/content/crash-collision
+  75 CC0 breaking / falling / hit sfx by rubberduck, CC0, https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+  Glass Break by TinyWorlds, CC0, https://opengameart.org/content/glass-break
+  Fantozzi's Footsteps (Grass/Sand & Stone) by qubodup, CC0, https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+  Crowd Shouting/Speaking Ambience by StarNinjas, CC0, https://opengameart.org/content/crowd-shoutingspeaking-ambience
+  Crickets Ambient Noise (loopable) by Wolfgang_, CC0, https://opengameart.org/content/crickets-ambient-noise-loopable
+  Bicycle Sounds + Rotating Bicycle Bell by AntumDeluge, CC0, https://opengameart.org/content/bicycle-sounds
+  Frequency Static Sound Effects (ScatterNoise1) by bretbernhoft, CC0, https://opengameart.org/content/frequency-static-sound-effects
+  The Free Firearm Sound Library, selected guns only: 1911 pistol, M1917 Enfield rifle, Carl Gustav M45 SMG, AK-47, Mosin Nagant. Field recordings, 96 kHz; we converted WAV to OGG Vorbis q6 by bart (OpenGameArt user), CC0, https://opengameart.org/content/the-free-firearm-sound-library
+  "Jeep-CJ5-1965-final" by deleted_user_1995570 (freesound.org), CC0
+  "auto, '74 VW bug, ext contact mic on hood: idle, revs, accelerate, drive" by be_a_hero_not_a_patriot (freesound.org), CC0
+  "Old car start idle revs pulls away rumble" by TRP (freesound.org), CC0
+  "Diesel Truck Idling Front" by ibirdfilm (freesound.org), CC0
+  "Muffled Distant Explosion" by NenadSimic (freesound.org), CC0
+  "AE0090 Volvo 740 GLE handbrake turn 01" by audible-edge (freesound.org), CC0
+  "Glass Break" by unfa (freesound.org), CC0
+  "Footsteps on concrete" by florianreichelt (freesound.org), CC0
+  "Footsteps Dirt Gravel" by PotatokingXII (freesound.org), CC0
+  "Crows of Dhaka Kaak" by talatahmed (freesound.org), CC0
+  "FM Radio Tuning Sweep" by davidbain (freesound.org), CC0
+  "evening call to prayer" by 3bagbrew (freesound.org), CC0
+
+Software
+
+  three.js (MIT licence), https://threejs.org
+  Draco 3D mesh decoder (Google, Apache License 2.0), https://github.com/google/draco, shipped in models/draco/
+
+Fonts
+
+  Noto Sans Bengali, Copyright 2018 The Noto Project Authors, SIL Open Font License 1.1 (fonts/OFL.txt)
