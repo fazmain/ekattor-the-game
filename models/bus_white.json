@@ -1,0 +1,403 @@
+{
+ "id": "bus_white",
+ "kind": "vehicle",
+ "wheels": [
+  {
+   "name": "FL",
+   "node": "wheel_FL",
+   "x": -1.0199999809265137,
+   "y": 0.5,
+   "z": -2.2699999809265137,
+   "r": 0.49672991037368774,
+   "w": 0.4118497371673584,
+   "steer": true
+  },
+  {
+   "name": "FR",
+   "node": "wheel_FR",
+   "x": 1.0099999904632568,
+   "y": 0.5,
+   "z": -2.240000009536743,
+   "r": 0.501548171043396,
+   "w": 0.28267812728881836,
+   "steer": true
+  },
+  {
+   "name": "RR",
+   "node": "wheel_RR",
+   "x": 0.8399999737739563,
+   "y": 0.5,
+   "z": 1.9700000286102295,
+   "r": 0.4980369210243225,
+   "w": 0.35929542779922485,
+   "steer": false
+  },
+  {
+   "name": "RL",
+   "node": "wheel_RL",
+   "x": -0.8399999737739563,
+   "y": 0.5,
+   "z": 1.9700000286102295,
+   "r": 0.49796175956726074,
+   "w": 0.3525049090385437,
+   "steer": false
+  }
+ ],
+ "doors": [],
+ "lamps": {
+  "lamp_head": [],
+  "lamp_tail": []
+ },
+ "size": {
+  "length": 8.128215312957764,
+  "width": 2.760003089904785,
+  "height": 2.6785823702812195
+ },
+ "bbox": {
+  "min": [
+   -1.3765168190002441,
+   -0.008166491985321045,
+   -4.062577247619629
+  ],
+  "max": [
+   1.383486270904541,
+   2.6704158782958984,
+   4.065638065338135
+  ]
+ },
+ "tris": 15000,
+ "tris_by_node": {
+  "body": 12600,
+  "wheel_FL": 600,
+  "wheel_FR": 600,
+  "wheel_RL": 600,
+  "wheel_RR": 600
+ },
+ "materials": [
+  "CERULEAN_BLUE",
+  "CHASSIS",
+  "Glass",
+  "Metallic",
+  "SIGN",
+  "aloominum",
+  "aluminium",
+  "bakelite",
+  "blak",
+  "buswheel",
+  "grooves",
+  "headlight_glass",
+  "lorrymetal",
+  "mirror",
+  "paint2",
+  "paint_white",
+  "rigabus",
+  "seats",
+  "tail_light",
+  "textureford",
+  "tyre_black",
+  "van_paint_2",
+  "white",
+  "wood_varnished"
+ ],
+ "anchors": {},
+ "seat_probes": [
+  {
+   "x": 0.75,
+   "z": -3.6,
+   "hits_down": [
+    [
+     2.55,
+     "body",
+     "paint_white.001"
+    ],
+    [
+     2.52,
+     "body",
+     "flat"
+    ],
+    [
+     2.453,
+     "body",
+     "flat"
+    ],
+    [
+     2.392,
+     "body",
+     "flat"
+    ],
+    [
+     0.913,
+     "body",
+     "flat"
+    ],
+    [
+     0.885,
+     "body",
+     "flat"
+    ]
+   ]
+  },
+  {
+   "x": 0.75,
+   "z": -2.6,
+   "hits_down": [
+    [
+     2.595,
+     "body",
+     "paint_white.001"
+    ],
+    [
+     2.564,
+     "body",
+     "flat"
+    ],
+    [
+     2.447,
+     "body",
+     "flat"
+    ],
+    [
+     2.386,
+     "body",
+     "flat"
+    ],
+    [
+     1.673,
+     "body",
+     "flat"
+    ],
+    [
+     1.012,
+     "body",
+     "flat"
+    ],
+    [
+     0.89,
+     "body",
+     "flat"
+    ]
+   ]
+  },
+  {
+   "x": -0.75,
+   "z": -2.6,
+   "hits_down": [
+    [
+     2.601,
+     "body",
+     "paint_white.001"
+    ],
+    [
+     2.567,
+     "body",
+     "flat"
+    ],
+    [
+     2.447,
+     "body",
+     "flat"
+    ],
+    [
+     2.386,
+     "body",
+     "flat"
+    ],
+    [
+     1.294,
+     "body",
+     "flat"
+    ],
+    [
+     1.276,
+     "body",
+     "flat"
+    ],
+    [
+     1.012,
+     "body",
+     "flat"
+    ],
+    [
+     0.886,
+     "body",
+     "flat"
+    ]
+   ]
+  },
+  {
+   "x": 0.75,
+   "z": 0,
+   "hits_down": [
+    [
+     2.601,
+     "body",
+     "paint_white.001"
+    ],
+    [
+     2.573,
+     "body",
+     "flat"
+    ],
+    [
+     2.432,
+     "body",
+     "flat"
+    ],
+    [
+     2.37,
+     "body",
+     "flat"
+    ],
+    [
+     1.532,
+     "body",
+     "flat"
+    ],
+    [
+     1.424,
+     "body",
+     "flat"
+    ],
+    [
+     0.997,
+     "body",
+     "flat"
+    ]
+   ]
+  },
+  {
+   "x": -0.75,
+   "z": 0,
+   "hits_down": [
+    [
+     2.605,
+     "body",
+     "paint_white.001"
+    ],
+    [
+     2.572,
+     "body",
+     "flat"
+    ],
+    [
+     2.432,
+     "body",
+     "flat"
+    ],
+    [
+     2.371,
+     "body",
+     "flat"
+    ],
+    [
+     1.524,
+     "body",
+     "flat"
+    ],
+    [
+     1.423,
+     "body",
+     "flat"
+    ],
+    [
+     0.997,
+     "body",
+     "flat"
+    ]
+   ]
+  },
+  {
+   "x": 0.75,
+   "z": 2,
+   "hits_down": [
+    [
+     2.588,
+     "body",
+     "paint_white.001"
+    ],
+    [
+     2.554,
+     "body",
+     "flat"
+    ],
+    [
+     2.426,
+     "body",
+     "flat"
+    ],
+    [
+     2.364,
+     "body",
+     "flat"
+    ],
+    [
+     1.289,
+     "body",
+     "flat"
+    ],
+    [
+     1.247,
+     "body",
+     "flat"
+    ],
+    [
+     0.985,
+     "body",
+     "flat"
+    ],
+    [
+     0.983,
+     "wheel_RR",
+     "flat"
+    ]
+   ]
+  },
+  {
+   "x": -0.75,
+   "z": 2,
+   "hits_down": [
+    [
+     2.591,
+     "body",
+     "paint_white.001"
+    ],
+    [
+     2.555,
+     "body",
+     "flat"
+    ],
+    [
+     2.426,
+     "body",
+     "flat"
+    ],
+    [
+     2.364,
+     "body",
+     "flat"
+    ],
+    [
+     1.3,
+     "body",
+     "flat"
+    ],
+    [
+     1.248,
+     "body",
+     "flat"
+    ],
+    [
+     0.985,
+     "body",
+     "flat"
+    ],
+    [
+     0.968,
+     "wheel_RL",
+     "flat"
+    ]
+   ]
+  }
+ ],
+ "bytes": 336764
+}

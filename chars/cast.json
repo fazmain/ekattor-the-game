@@ -1,0 +1,273 @@
+{
+ "alam": {
+  "files": [
+   "alam"
+  ],
+  "named": true,
+  "female": false,
+  "heights": {
+   "alam": 1.75
+  }
+ },
+ "atm_haider": {
+  "files": [
+   "atm_haider"
+  ],
+  "named": true,
+  "female": false,
+  "heights": {
+   "atm_haider": 1.72
+  }
+ },
+ "badol": {
+  "files": [
+   "badol"
+  ],
+  "named": true,
+  "female": false,
+  "heights": {
+   "badol": 1.66
+  }
+ },
+ "car_owner": {
+  "files": [
+   "car_owner_1",
+   "car_owner_2"
+  ],
+  "named": false,
+  "female": false,
+  "heights": {
+   "car_owner_1": 1.72,
+   "car_owner_2": 1.71
+  }
+ },
+ "chullu": {
+  "files": [
+   "chullu"
+  ],
+  "named": true,
+  "female": false,
+  "heights": {
+   "chullu": 1.69
+  }
+ },
+ "civ_man_lungi": {
+  "files": [
+   "civ_man_lungi_1",
+   "civ_man_lungi_2",
+   "civ_man_lungi_3",
+   "civ_man_lungi_4"
+  ],
+  "named": false,
+  "female": false,
+  "heights": {
+   "civ_man_lungi_1": 1.69,
+   "civ_man_lungi_2": 1.73,
+   "civ_man_lungi_3": 1.71,
+   "civ_man_lungi_4": 1.71
+  },
+  "long": "lungi"
+ },
+ "civ_man_panjabi": {
+  "files": [
+   "civ_man_panjabi_1",
+   "civ_man_panjabi_2",
+   "civ_man_panjabi_3"
+  ],
+  "named": false,
+  "female": false,
+  "heights": {
+   "civ_man_panjabi_1": 1.69,
+   "civ_man_panjabi_2": 1.74,
+   "civ_man_panjabi_3": 1.69
+  }
+ },
+ "civ_man_shirt": {
+  "files": [
+   "civ_man_shirt_1",
+   "civ_man_shirt_2",
+   "civ_man_shirt_3",
+   "civ_man_shirt_4"
+  ],
+  "named": false,
+  "female": false,
+  "heights": {
+   "civ_man_shirt_1": 1.69,
+   "civ_man_shirt_2": 1.73,
+   "civ_man_shirt_3": 1.71,
+   "civ_man_shirt_4": 1.71
+  }
+ },
+ "civ_woman_sari": {
+  "files": [
+   "civ_woman_sari_1",
+   "civ_woman_sari_2",
+   "civ_woman_sari_3",
+   "civ_woman_sari_4"
+  ],
+  "named": false,
+  "female": true,
+  "heights": {
+   "civ_woman_sari_1": 1.59,
+   "civ_woman_sari_2": 1.61,
+   "civ_woman_sari_3": 1.61,
+   "civ_woman_sari_4": 1.62
+  },
+  "long": "sari"
+ },
+ "foreign_delegate": {
+  "files": [
+   "foreign_delegate_1",
+   "foreign_delegate_2"
+  ],
+  "named": false,
+  "female": false,
+  "heights": {
+   "foreign_delegate_1": 1.69,
+   "foreign_delegate_2": 1.73
+  }
+ },
+ "hotel_doorman": {
+  "files": [
+   "hotel_doorman_1",
+   "hotel_doorman_2"
+  ],
+  "named": false,
+  "female": false,
+  "heights": {
+   "hotel_doorman_1": 1.69,
+   "hotel_doorman_2": 1.73
+  }
+ },
+ "journalist": {
+  "files": [
+   "journalist_1",
+   "journalist_2"
+  ],
+  "named": false,
+  "female": false,
+  "heights": {
+   "journalist_1": 1.7,
+   "journalist_2": 1.69
+  }
+ },
+ "khaled_mosharraf": {
+  "files": [
+   "khaled_mosharraf"
+  ],
+  "named": true,
+  "female": false,
+  "heights": {
+   "khaled_mosharraf": 1.74
+  }
+ },
+ "maya": {
+  "files": [
+   "maya"
+  ],
+  "named": true,
+  "female": false,
+  "heights": {
+   "maya": 1.7
+  }
+ },
+ "militia": {
+  "files": [
+   "militia_1",
+   "militia_2"
+  ],
+  "named": false,
+  "female": false,
+  "heights": {
+   "militia_1": 1.72,
+   "militia_2": 1.74
+  }
+ },
+ "pak_officer": {
+  "files": [
+   "pak_officer_1",
+   "pak_officer_2"
+  ],
+  "named": false,
+  "female": false,
+  "heights": {
+   "pak_officer_1": 1.73,
+   "pak_officer_2": 1.71
+  }
+ },
+ "pak_soldier": {
+  "files": [
+   "pak_soldier_1",
+   "pak_soldier_2",
+   "pak_soldier_3",
+   "pak_soldier_4"
+  ],
+  "named": false,
+  "female": false,
+  "heights": {
+   "pak_soldier_1": 1.73,
+   "pak_soldier_2": 1.71,
+   "pak_soldier_3": 1.71,
+   "pak_soldier_4": 1.72
+  }
+ },
+ "player": {
+  "files": [
+   "player"
+  ],
+  "named": true,
+  "female": false,
+  "heights": {
+   "player": 1.7
+  }
+ },
+ "police": {
+  "files": [
+   "police_1",
+   "police_2",
+   "police_3"
+  ],
+  "named": false,
+  "female": false,
+  "heights": {
+   "police_1": 1.74,
+   "police_2": 1.69,
+   "police_3": 1.72
+  }
+ },
+ "rickshaw_puller": {
+  "files": [
+   "rickshaw_puller_1",
+   "rickshaw_puller_2",
+   "rickshaw_puller_3"
+  ],
+  "named": false,
+  "female": false,
+  "heights": {
+   "rickshaw_puller_1": 1.69,
+   "rickshaw_puller_2": 1.74,
+   "rickshaw_puller_3": 1.7
+  },
+  "long": "lungi"
+ },
+ "shopon": {
+  "files": [
+   "shopon"
+  ],
+  "named": true,
+  "female": false,
+  "heights": {
+   "shopon": 1.62
+  }
+ },
+ "zia": {
+  "files": [
+   "zia"
+  ],
+  "named": true,
+  "female": false,
+  "heights": {
+   "zia": 1.67
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "field_radio",
+ "kind": "prop",
+ "wheels": [],
+ "doors": [],
+ "lamps": {
+  "lamp_head": [],
+  "lamp_tail": []
+ },
+ "size": {
+  "length": 0.413593590259552,
+  "width": 0.573836624622345,
+  "height": 0.4339602060208563
+ },
+ "bbox": {
+  "min": [
+   -0.28697532415390015,
+   0.00043269325396977365,
+   -0.20701372623443604
+  ],
+  "max": [
+   0.2868613004684448,
+   0.43439289927482605,
+   0.20657986402511597
+  ]
+ },
+ "tris": 6000,
+ "tris_by_node": {
+  "body": 6000
+ },
+ "materials": [
+  "vintage_radio_transceiver",
+  "vintage_radio_transceiver_accessories"
+ ],
+ "bytes": 340036
+}

@@ -1,0 +1,1 @@
+class s{s;constructor(t){this.s=(t|0)^2654435769,this.next()}next(){let t=this.s=this.s+1831565813|0;return t=Math.imul(t^t>>>15,t|1),t^=t+Math.imul(t^t>>>7,t|61),((t^t>>>14)>>>0)/4294967296}range(t,n){return t+(n-t)*this.next()}int(t,n){return Math.floor(this.range(t,n+1))}pick(t){return t[Math.floor(this.next()*t.length)%t.length]}chance(t){return this.next()<t}}export{s as R};

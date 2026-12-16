@@ -1,0 +1,71 @@
+{
+ "id": "rifle_type56",
+ "kind": "weapon",
+ "wheels": [],
+ "doors": [],
+ "lamps": {
+  "lamp_head": [],
+  "lamp_tail": []
+ },
+ "attach": {
+  "grip": [
+   0,
+   0,
+   0
+  ],
+  "support": [
+   0.0,
+   0.034,
+   -0.407
+  ],
+  "muzzle": [
+   0.0,
+   0.044,
+   -0.608
+  ],
+  "butt": [
+   0.0,
+   -0.026,
+   0.258
+  ]
+ },
+ "size": {
+  "length": 0.8740001618862152,
+  "width": 0.05778193101286888,
+  "height": 0.2618822529911995
+ },
+ "bbox": {
+  "min": [
+   -0.028891991823911667,
+   -0.15694963932037354,
+   -0.6090001463890076
+  ],
+  "max": [
+   0.028889939188957214,
+   0.10493261367082596,
+   0.26500001549720764
+  ]
+ },
+ "tris": 5997,
+ "tris_by_node": {
+  "body": 5997
+ },
+ "materials": [
+  "Material",
+  "Material.001",
+  "Material.002",
+  "Material.003",
+  "Material.004",
+  "Material.008",
+  "Material.009",
+  "Material.010",
+  "Material.011",
+  "Material.012",
+  "Material.013",
+  "Material.014",
+  "Material.015",
+  "Material.016",
+  "Material.017"
+ ],
+ "bytes": 49596
+}

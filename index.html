@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<link rel="icon" href="data:,">
+<title>Ekattor — Dhaka, 1971</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#game{position:fixed;inset:0;width:100%;height:100%;display:block}#ui{position:fixed;inset:0;pointer-events:none}
+/* bundled Bengali face (OFL; public/fonts) so the title never falls back to a box / bitmap font before system fonts */
+@font-face{font-family:"EK Bengali";src:url(fonts/NotoSansBengali.woff2) format("woff2");font-weight:100 900;font-display:block}
+/* Loading overlay: pure HTML/CSS so it shows before any script loads; driven by the inline script below. */
+#boot{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:#0b0907;transition:opacity .8s;
+  --u:min(calc(100vw / 1280), calc(100vh / 720));font-family:"Century Schoolbook","New Century Schoolbook","C059",Georgia,serif}
+#boot.out{opacity:0;pointer-events:none}
+#boot .bill{position:relative;width:calc(460*var(--u));padding:calc(28*var(--u)) calc(36*var(--u)) calc(24*var(--u));color:#1c1915;transform:rotate(-.8deg);
+  background:#ebe1c4 linear-gradient(180deg,rgba(255,250,235,.35),rgba(120,95,50,.12));box-shadow:0 calc(16*var(--u)) calc(50*var(--u)) rgba(0,0,0,.75)}
+#boot .top{display:flex;justify-content:space-between;font:calc(10*var(--u))/1 "Courier New",Courier,monospace;letter-spacing:.3em;border-bottom:calc(1.5*var(--u)) solid #1c1915;padding-bottom:calc(6*var(--u))}
+#boot .ttl{margin:calc(18*var(--u)) 0 calc(4*var(--u));text-align:center}
+#boot .ttl .en{display:block;font:calc(48*var(--u))/1 "Oswald","Bebas Neue","Impact","Haettenschweiler","Arial Narrow Bold","Arial Black",sans-serif;letter-spacing:.12em}
+#boot .ttl .bn{display:block;font:calc(24*var(--u))/1.3 "Kohinoor Bangla","Bangla Sangam MN","Nirmala UI","Vrinda","EK Bengali",sans-serif;color:#b8262b}
+#boot .flag{height:calc(4*var(--u));width:calc(120*var(--u));margin:calc(10*var(--u)) auto calc(18*var(--u));background:linear-gradient(90deg,#0d5a39 0 40%,#b8262b 40% 60%,#0d5a39 60%)}
+#boot .bar{position:relative;height:calc(5*var(--u));background:rgba(28,25,21,.18);border:calc(1*var(--u)) solid rgba(28,25,21,.55);overflow:hidden}
+#boot .bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:#1c1915;transition:width .35s ease}
+#boot.wait .bar i{width:30%!important;animation:bootslide 1.6s ease-in-out infinite}
+@keyframes bootslide{0%{transform:translateX(-100%)}100%{transform:translateX(340%)}}
+#boot .st{display:flex;justify-content:space-between;margin-top:calc(7*var(--u));font:calc(11*var(--u))/1.3 "Courier New",Courier,monospace;letter-spacing:.12em;text-transform:uppercase}
+#boot .line{margin:calc(16*var(--u)) 0 0;font:italic calc(14*var(--u))/1.45 "Century Schoolbook",Georgia,serif;text-align:center;color:#3a332a;min-height:2.9em}
+#boot .err{display:none;margin-top:calc(14*var(--u));padding:calc(10*var(--u)) calc(12*var(--u));border:calc(2*var(--u)) solid #b8262b;color:#8f1b16;font:calc(13*var(--u))/1.4 "Courier New",Courier,monospace}
+#boot.fail .err{display:block}#boot.fail .bar i{background:#b8262b}
+#boot .err button{margin-top:calc(8*var(--u));font:bold calc(12*var(--u))/1 "Courier New",monospace;letter-spacing:.2em;padding:calc(6*var(--u)) calc(10*var(--u));border:calc(1.5*var(--u)) solid #1c1915;background:none;cursor:pointer}
+@media (prefers-reduced-motion: reduce){#boot.wait .bar i{animation:none}}
+</style>
+  <script type="module" crossorigin src="./assets/main-JP-QFn6j.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-CmsKOCeN.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-SHBQwK8L.js">
+  <link rel="modulepreload" crossorigin href="./assets/math-De5XfFyb.js">
+  <link rel="modulepreload" crossorigin href="./assets/vehicle-Ct9BbLkl.js">
+  <link rel="modulepreload" crossorigin href="./assets/quality-CUfsdw1l.js">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="ui"></div>
+<div id="boot" class="wait" role="status" aria-live="polite">
+  <div class="bill">
+    <div class="top"><span>MISSION 1</span><span>DACCA · 1971</span></div>
+    <div class="ttl"><span class="en">EKATTOR</span><span class="bn" lang="bn">একাত্তর</span></div>
+    <div class="flag"></div>
+    <div class="bar"><i></i></div>
+    <div class="st"><span class="what">Setting type…</span><span class="pct"></span></div>
+    <p class="line">Dacca, June 1971. The curfew is lifted for the day; the city goes about its business under the eyes of the army.</p>
+    <div class="err"><span class="msg"></span><br><button type="button" onclick="location.reload()">RELOAD</button></div>
+  </div>
+</div>
+<script>
+// Loading overlay. Listens for `ekattor:assets` ({phase, loaded, total, failed, file}; also window.__assetLoad) from the
+// models and `ekattor:boot` ({stage, message?}) from main.ts; fades out when the game is ready; shows failures.
+(function () {
+  var el = document.getElementById('boot'), bar = el.querySelector('.bar i'), what = el.querySelector('.what'), pct = el.querySelector('.pct');
+  var line = el.querySelector('.line'), msg = el.querySelector('.msg');
+  var LINES = [
+    'Dacca, June 1971. The curfew is lifted for the day; the city goes about its business under the eyes of the army.',
+    'A World Bank delegation is in town. Radio Pakistan says life in the province is normal.',
+    'Melaghar, Tripura: the boys of Sector 2 have been trained for one thing. Make the world hear it.',
+    'The monsoon is late this year. The krishnachura on Minto Road is in flower.'
+  ];
+  var li = 0, done = false, frac = 0, assetsSeen = false;
+  var lineT = setInterval(function () { if (done) return; li = (li + 1) % LINES.length; line.textContent = LINES[li]; }, 6000);
+  function set(f, label) {
+    frac = Math.max(frac, Math.min(1, f));
+    el.classList.remove('wait');
+    bar.style.width = (frac * 100).toFixed(1) + '%';
+    pct.textContent = Math.round(frac * 100) + '%';
+    if (label) what.textContent = label;
+  }
+  function fail(text) {
+    if (done) return;
+    el.classList.remove('wait'); el.classList.add('fail');
+    what.textContent = 'Loading stopped';
+    msg.textContent = text || 'Something went wrong while loading the game.';
+  }
+  // stages: scripts 0-10 %, models (stage 1) 10-75 %, world 75-90 %, mission + menu 90-100 %
+  window.addEventListener('ekattor:assets', function (e) {
+    var d = e.detail || {}; assetsSeen = true;
+    if (d.phase === 'core' && d.total) set(0.1 + 0.65 * (d.loaded / d.total), 'Loading cars and props ' + d.loaded + ' / ' + d.total);
+  });
+  window.addEventListener('ekattor:boot', function (e) {
+    var d = e.detail || {};
+    if (d.stage === 'start') set(0.1, 'Loading cars and props…');
+    else if (d.stage === 'world') set(0.9, 'Laying out the streets…');
+    else if (d.stage === 'ui') set(0.93, 'Printing the handbills…');
+    else if (d.stage === 'ready') {
+      set(1, 'Ready');
+      var f = (window.__assetLoad && window.__assetLoad.failed) || [];
+      if (f.length) what.textContent = f.length + ' model(s) missing: simplified stand-ins used';
+      done = true; clearInterval(lineT);
+      setTimeout(function () { el.classList.add('out'); setTimeout(function () { el.remove(); }, 900); }, f.length ? 1400 : 250);
+    } else if (d.stage === 'error') fail(d.message);
+  });
+  // the world build blocks the page for a moment after the models: say so when the bar sits at the end of stage 1
+  window.addEventListener('ekattor:assets', function (e) { var d = e.detail || {}; if (d.phase !== 'core' || d.loaded < d.total) return; set(0.75, 'Laying out the streets…'); });
+  window.addEventListener('error', function (e) { if (!done && e && e.message && !/ResizeObserver/.test(e.message)) fail('Error: ' + e.message); });
+  window.addEventListener('unhandledrejection', function (e) { if (!done) fail('Error: ' + ((e.reason && e.reason.message) || e.reason || 'unknown')); });
+  setTimeout(function () { if (!done && !el.classList.contains('fail')) what.textContent = assetsSeen ? 'Still loading — a slow connection?' : 'Still loading the scripts…'; }, 45000);
+  window.__bootOverlay = { set: set, fail: fail };
+})();
+</script>
+</body>
+</html>
