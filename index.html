@@ -3,7 +3,20 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<link rel="icon" href="data:,">
+<link rel="icon" type="image/png" href="./icons/icon-192.png">
+<!-- Home Screen web app (the only full-screen route on iPhone: Safari has no element fullscreen there). The manifest
+     paths are relative to the manifest, so they hold under /ekattor-the-game/ and any other sub-path. -->
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#0b0907" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="Ekattor" />
+<!-- black-translucent: the page (black) runs edge to edge under the status bar; the UI keeps clear with safe-area insets -->
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="152x152" href="./icons/apple-touch-icon-152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="./icons/apple-touch-icon-167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
 <meta name="description" content="Ekattor: a story game set in Dacca, 1971. Play the Crack Platoon's raid on the Hotel InterContinental. Beta." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Ekattor — Dacca, 1971" />
@@ -12,7 +25,9 @@
 <meta property="og:url" content="https://fazmain.github.io/ekattor-the-game/" />
 <meta name="twitter:card" content="summary_large_image" />
 <title>Ekattor — Dhaka, 1971</title>
-<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#game{position:fixed;inset:0;width:100%;height:100%;display:block}#ui{position:fixed;inset:0;pointer-events:none}
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden;overscroll-behavior:none}
+@supports (height:100dvh){html,body{height:100dvh}}
+#game{position:fixed;inset:0;width:100%;height:100%;display:block}#ui{position:fixed;inset:0;pointer-events:none}
 /* bundled Bengali face (OFL; public/fonts) so the title never falls back to a box / bitmap font before system fonts */
 @font-face{font-family:"EK Bengali";src:url(fonts/NotoSansBengali.woff2) format("woff2");font-weight:100 900;font-display:block}
 /* Loading overlay: pure HTML/CSS so it shows before any script loads; driven by the inline script below. */
@@ -35,14 +50,26 @@
 #boot .err{display:none;margin-top:calc(14*var(--u));padding:calc(10*var(--u)) calc(12*var(--u));border:calc(2*var(--u)) solid #b8262b;color:#8f1b16;font:calc(13*var(--u))/1.4 "Courier New",Courier,monospace}
 #boot.fail .err{display:block}#boot.fail .bar i{background:#b8262b}
 #boot .err button{margin-top:calc(8*var(--u));font:bold calc(12*var(--u))/1 "Courier New",monospace;letter-spacing:.2em;padding:calc(6*var(--u)) calc(10*var(--u));border:calc(1.5*var(--u)) solid #1c1915;background:none;cursor:pointer}
+/* phones: the 1280 x 720 scale made this unreadable (6 px text, a 15 px Reload button); size it for a small screen */
+@media (max-height:520px),(max-width:760px){
+  #boot{--u:min(calc(100vw / 620), calc(100vh / 400));padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);box-sizing:border-box}
+  #boot .bill{padding:calc(18*var(--u)) calc(30*var(--u)) calc(16*var(--u))}
+  #boot .ttl{margin-top:calc(10*var(--u))}
+  #boot .flag{margin-bottom:calc(12*var(--u))}
+  #boot .line{margin-top:calc(10*var(--u))}
+  #boot.fail .line{display:none}
+  #boot .err{margin-top:calc(10*var(--u))}
+  #boot .err button{display:block;margin:calc(8*var(--u)) 0 0;min-height:44px;min-width:140px;font-size:max(14px, calc(14*var(--u)));touch-action:manipulation}
+}
+@supports (height:100dvh){@media (max-height:520px),(max-width:760px){#boot{--u:min(calc(100vw / 620), calc(100dvh / 400))}}}
 @media (prefers-reduced-motion: reduce){#boot.wait .bar i{animation:none}}
 </style>
-  <script type="module" crossorigin src="./assets/main-MVdFmK9k.js"></script>
+  <script type="module" crossorigin src="./assets/main-xKFGA4Y_.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-CmsKOCeN.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-u6sldKXe.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-qzVO0Zjs.js">
   <link rel="modulepreload" crossorigin href="./assets/math-De5XfFyb.js">
-  <link rel="modulepreload" crossorigin href="./assets/vehicle-BXtxULIO.js">
+  <link rel="modulepreload" crossorigin href="./assets/vehicle-CKDsG4Ey.js">
   <link rel="modulepreload" crossorigin href="./assets/quality-hoSgrLZU.js">
 </head>
 <body>
