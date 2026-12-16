@@ -15,26 +15,21 @@ This is an early build of one mission, shared for testing. Expect rough edges:
 - A few cutscene shots are still being reworked.
 - Difficulty, especially the final chase, has not been tuned with many players.
 - Performance has only been tested on a small number of machines.
-- Desktop only. It needs a keyboard and mouse; phones and tablets are not supported yet.
+- Phone support is new and has been tested on very few devices. Older or low-end phones may run it slowly or not at all.
 
 More missions are planned.
 
 ## How to play
 
-You need a desktop or laptop with a recent version of Chrome, Edge or Firefox, and Python 3 (already installed on macOS and most Linux systems).
+**Play in your browser: <https://fazmain.github.io/ekattor-the-game/>**
 
-1. Go to the [Releases](../../releases) page and download the latest `ekattor-…-play.zip`.
-2. Unzip it.
-3. Open a terminal in the unzipped folder and run:
-   ```
-   python3 -m http.server 8000
-   ```
-   On Windows, use `py -m http.server 8000`.
-4. Open <http://localhost:8000> in your browser.
+It works on desktop and laptop browsers (Chrome, Edge, Firefox, Safari) with a keyboard and mouse, and on phones with touch controls. On a phone, hold it sideways. The first load downloads about 8 to 25 MB depending on the device.
 
-Opening `index.html` by double-clicking will not work. The game has to be served by a local web server, which is what step 3 does. Any other static file server works too, for example `npx serve`.
+If it runs slowly, open Settings from the pause menu and lower the graphics quality.
 
-To stop the server, press Ctrl+C in the terminal.
+### Running it offline
+
+You can also download a build from the [Releases](../../releases) page. Unzip it, open a terminal in the folder and run `python3 -m http.server 8000` (on Windows, `py -m http.server 8000`), then open <http://localhost:8000>. Opening `index.html` by double-clicking will not work.
 
 ## Controls
 
@@ -53,7 +48,7 @@ To stop the server, press Ctrl+C in the terminal.
 | Pause | Esc |
 | Show frame rate | F8 |
 
-If the game runs slowly, open Settings from the pause menu and set graphics quality to Low.
+On a phone the controls are on screen: a thumb stick on the left, buttons on the right, and drag to look around.
 
 ## About the history
 
